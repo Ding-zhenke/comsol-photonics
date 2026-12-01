@@ -1,0 +1,15 @@
+{
+  "name": "comsol-photonics",
+  "version": "0.1.0",
+  "description": "COMSOL 光子晶体原胞与界面能带、模型预检、模态判读和运行交付。",
+  "author": {
+    "name": "Ding-zhenke"
+  },
+  "repository": "https://github.com/Ding-zhenke/comsol-photonics",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "COMSOL 光子晶体能带",
+    "shortDescription": "从原胞、超胞到可核查的复频率和场图",
+    "category": "Developer Tools"
+  }
+}

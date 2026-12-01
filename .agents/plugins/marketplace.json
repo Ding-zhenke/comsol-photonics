@@ -1,0 +1,20 @@
+{
+  "name": "comsol-photonics-tools",
+  "interface": {
+    "displayName": "COMSOL Photonics"
+  },
+  "plugins": [
+    {
+      "name": "comsol-photonics",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
