@@ -1,9 +1,15 @@
 ---
 name: comsol-run-handoff
-description: 排查 COMSOL MCP、MPh、Java 或 batch 连接问题，准备原生 MPH 服务器交付，核对求解状态、外层扫描、回读和结果导出位置。
+description: 排查 COMSOL 桌面配置目录报错及 MCP、MPh、Java 或 batch 连接问题，准备原生 MPH 服务器交付，核对求解状态、外层扫描、回读和结果导出位置。
 ---
 
 # 连接、保存与交付
+
+## 桌面启动时无法创建配置目录
+
+按弹窗中报告的实际路径检查 COMSOL 启动账号是否可创建和写入目录，检查路径重定向、同名文件和磁盘空间。用当前账号在可写的本机目录建独立配置目录，单次启动原 COMSOL 可执行文件并附加 `-configuration "<可写本地目录>"`。确认桌面能打开，再打开原 MPH 验证。如需迁移旧配置，保留原目录备份，先确认相关桌面实例已退出。MCP 的 Python/JVM 探测和服务端口检查用于对应的连接报错。
+
+[COMSOL Windows 启动参数](https://doc.comsol.com/6.3/doc/com.comsol.help.comsol/comsol_ref_running.38.31.html)
 
 ## 连接失败
 

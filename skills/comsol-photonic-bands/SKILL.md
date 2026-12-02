@@ -1,6 +1,6 @@
 ---
 name: comsol-photonic-bands
-description: 建立或比较 COMSOL 二维光子晶体原胞、三维光子晶体薄板的电磁本征频率能带，确定 Bloch 路径、偏振分量、频率窗口与带隙收敛。
+description: 建立或比较 COMSOL 二维光子晶体原胞、三维光子晶体薄板的电磁本征频率能带，确定 Bloch 路径、偏振分量、频率窗口、带隙收敛与磁光 Chern 带隙。
 ---
 
 # 建立体能带研究
@@ -27,5 +27,7 @@ description: 建立或比较 COMSOL 二维光子晶体原胞、三维光子晶�
 - 获准计算时先在高对称点和一个普通点试算，检查实部、虚部、场型和返回根分布。对候选带边加密 k、增加根数并移动搜索中心，用相邻窗口交叠的模式比较。对 3D 板分别改变网格、缓冲高度、截断设置，一次改变一个因素。
 - 先给沿已采样路径的候选带隙，取下带最大值与上带最小值。完全带隙再检查对称性允许的不可约区内部和相关偏振；局部损耗或调制降低对称性时重评可用区域。归一化频率 af/c 与物理频率并列时注明 a 的定义。
 - 保存原生全局频率图、选定模式的场图和含虚部的原始表；[结果审查](../comsol-band-results/SKILL.md)用于分支匹配和导出核对。二维结果与三维板比较时列出实际厚度、垂直约束及辐射通道，比较相同位置的场型和带边。
+
+YIG 或其他旋磁介质的完整体隙与 Chern 数计算见 [磁光体隙与 Chern 核查](../comsol-interface-bands/references/gyromagnetic-yig.md#体隙与-chern-数)。
 
 复核版本相关设置可对照 [COMSOL 光子晶体带隙示例](https://doc.comsol.com/6.3/doc/com.comsol.help.models.woptics.bandgap_photonic_crystal/bandgap_photonic_crystal.html)。
